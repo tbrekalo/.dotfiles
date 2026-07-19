@@ -1,10 +1,16 @@
 background-blur = 40
 background-opacity = 0.95
 
+clipboard-read = allow
+clipboard-write = allow
+
 confirm-close-surface = false
 
 keybind = alt+left=unbind
 keybind = alt+right=unbind
+
+link-url = true
+link-previews = true
 
 macos-option-as-alt = left
 macos-icon = blueprint
