@@ -251,27 +251,19 @@ vim.api.nvim_create_autocmd('BufWritePre', {
 })
 
 -- python
-vim.lsp.config('pyright', {
-  cmd = { 'pyright-langserver', '--stdio' },
+vim.lsp.config('ty', {
+  cmd = { 'ty', 'server' },
   filetypes = { 'python' },
   root_markers = {
+    'ty.toml',
     'pyproject.toml',
     'setup.py',
     'setup.cfg',
     'requirements.txt',
     '.git',
   },
-  settings = {
-    python = {
-      analysis = {
-        autoSearchPaths = true,
-        useLibraryCodeForTypes = true,
-        diagnosticMode = 'openFilesOnly',
-      },
-    },
-  },
 })
-vim.lsp.enable('pyright')
+vim.lsp.enable('ty')
 
 vim.lsp.config('ruff', {
   cmd = { 'ruff', 'server' },
