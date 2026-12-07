@@ -78,16 +78,16 @@ vim.api.nvim_create_autocmd('PackChanged', {
 
 -- plugins (neovim 0.12 builtin package manager)
 vim.pack.add({
-  { src = 'https://github.com/tpope/vim-fugitive' },
+  { src = 'https://github.com/EdenEast/nightfox.nvim' },
   { src = 'https://github.com/folke/lazydev.nvim' },
-  { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('*') },
   { src = 'https://github.com/nvim-lua/plenary.nvim' },
   { src = 'https://github.com/nvim-telescope/telescope-fzf-native.nvim' },
   { src = 'https://github.com/nvim-telescope/telescope.nvim' },
   { src = 'https://github.com/nvim-treesitter/nvim-treesitter', version = 'main' },
-  { src = 'https://github.com/windwp/nvim-ts-autotag' },
+  { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('*') },
+  { src = 'https://github.com/tpope/vim-fugitive' },
   { src = 'https://github.com/windwp/nvim-autopairs' },
-  { src = 'https://github.com/EdenEast/nightfox.nvim' },
+  { src = 'https://github.com/windwp/nvim-ts-autotag' },
 })
 
 -- lazydev
