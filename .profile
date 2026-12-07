@@ -10,9 +10,14 @@ if [ $(uname) = "Darwin" ]; then
         export PATH="$dir:$PATH"
     done;
 
-    for dir in $(brew --prefix)/opt/*/libexec/gnuman; do
-        export MANPATH="$dir:$MANPATH"
-    done;
+    for dir in "$(brew --prefix)"/opt/*/libexec/gnuman; do
+        [[ -d "$dir" ]] || continue
+        if [[ ":${MANPATH:-}:" != *":$dir:"* ]]; then
+            MANPATH="$dir:${MANPATH:-}"
+        fi
+    done
+
+export MANPATH
 
     export PATH="/opt/homebrew/opt/sqlite/bin:$PATH"
     export PATH="/opt/homebrew/opt/ccache/libexec:$PATH"
